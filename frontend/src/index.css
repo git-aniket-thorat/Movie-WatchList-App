@@ -1,0 +1,74 @@
+Page background
+body {
+    background-color: #2e8b57;
+    font-family: 'Trebuchet MS', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+
+.container-div {
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 320px;
+    margin: auto;
+    background-color: #298629;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+
+h1, h2 {
+    color: goldenrod;
+}
+
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 4px;
+    border: none;
+    font-size: 14px;
+}
+
+
+button {
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 4px;
+    width: 200px;
+    cursor: pointer;
+    margin: 6px auto;
+    background-color: goldenrod;
+    color: #1d5b07;
+    border: none;
+    display: block;
+}
+
+
+.movie-section {
+    margin-top: 20px;
+}
+
+
+.movie-item {
+    background-color: #1f6f3a;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.movie-item button {
+    width: auto;
+    padding: 5px 8px;
+    font-size: 12px;
+    margin-left: 5px;
+}
