@@ -1,14 +1,22 @@
 import { useState } from "react";
-import { useAuth } from "../context/AuthContext.jsx";
+import { useAuth } from "../context/AuthContext";
+import { loginUser } from "../api/api";
 
 export default function Login({ goToSignup }) {
   const { login } = useAuth();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
-    login(); // fake login
+
+    try {
+      const data = await loginUser({ email, password });
+      login(data.token); 
+    } catch (err) {
+      alert("Login failed");
+      console.error(err.message);
+    }
   }
 
   return (

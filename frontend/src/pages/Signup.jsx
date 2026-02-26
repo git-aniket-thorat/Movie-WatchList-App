@@ -1,12 +1,21 @@
 import { useState } from "react";
+import { signupUser } from "../api/api";
 
 export default function Signup({ goToLogin }) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
-    goToLogin(); 
+    
+    try {
+      await signupUser({ email, password });
+      alert("Signup successful! Please login.");
+      goToLogin();
+    } catch (err) {
+      alert("Signup failed");
+      console.error(err.message);
+    }
   }
 
   return (
